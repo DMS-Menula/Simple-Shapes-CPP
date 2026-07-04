@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Cpp\\firstapplication\\firstapplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E2DCD81-AF81-499C-B7D6-8E4381469D76}|firstapplication.vcxproj|E:\\Cpp\\firstapplication\\firstapplication\\firstapplication.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E2DCD81-AF81-499C-B7D6-8E4381469D76}|firstapplication.vcxproj|solutionrelative:firstapplication.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "firstapplication.cpp",
+              "DocumentMoniker": "E:\\Cpp\\firstapplication\\firstapplication\\firstapplication.cpp",
+              "RelativeDocumentMoniker": "firstapplication.cpp",
+              "ToolTip": "E:\\Cpp\\firstapplication\\firstapplication\\firstapplication.cpp",
+              "RelativeToolTip": "firstapplication.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-03T13:03:57.578Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
